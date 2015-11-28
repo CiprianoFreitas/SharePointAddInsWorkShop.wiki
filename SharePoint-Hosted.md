@@ -93,4 +93,30 @@ If we try to click the **Delete** link in the app it doesn't do anything. That's
 	    return false;
 	}
 
+Open your default.aspx and replace these two contentareas:
+
+``` 
+
+<%-- The markup in the following Content element will be placed in the TitleArea of the page --%>
+<asp:Content ContentPlaceHolderID="PlaceHolderPageTitleInTitleArea" runat="server">
+    SharePoint Add-ins Demo
+</asp:Content>
+
+<%-- The markup and script in the following Content element will be placed in the <body> of the page --%>
+<asp:Content ContentPlaceHolderID="PlaceHolderMain" runat="server">
+
+    <div>
+        <input id="username" placeholder="User Name" type="text" value="" />
+        <input id="age" placeholder="Age" type="number" value="" />
+        <button type="button" id="addBtn">Add</button>
+    </div>
+    <hr />
+    <div>
+        <ul id="results">
+
+        </ul>
+    </div>
+</asp:Content>
+``` 
+
 **That's it!** You've just created a simple SharePoint app

@@ -1,6 +1,7 @@
 # SharePoint Hosted
 
-We'll start this lab by opening the [starting template](https://github.com/CiprianoFreitas/SharePointAddInsWorkShop/tree/master/StartingTemplates/SharePointHosted) which contains a barebones project that will allow us to quickly get to the important stuff.
+We'll start this lab by creating a new Office/Sharepoint Add-In [Create Project](https://msdn.microsoft.com/en-us/library/office/fp142379.aspx#Create).
+This contains a barebones project that will allow us to quickly get to the important stuff.
 
 ## Create a SharePoint list
 SharePoint uses lists as a way to persist data, we'll start by creating a folder in the project which we'll name **Lists**, inside this folder we'll create a list by **right clicking** the folder selecting **Add -> New Item** and the selecting **List** inside the **Office/SharePoint** category. Lets name it `Users`

@@ -69,6 +69,11 @@ To be able to read the saved information when we open the app we need to add som
         });
     }
 
+    function addUserToUsersContainer(user) {
+        $('<li>' + user.Title + ' - ' + user.Age + ' (<a href="#" onclick="deleteUser(' + user.Id + ')">Delete User</a>)</li>').appendTo($('#results'));
+    }
+
+
 Now everytime we open the app we fetch the saved users from the list and show them in the app. 
 
 Now we only need to learn how to delete them.
@@ -119,4 +124,17 @@ Open your default.aspx and replace these two contentareas:
 </asp:Content>
 ``` 
 
+finally, let's change the entry point for the app:
+
+``` 
+    // This code runs when the DOM is ready and creates a context object which is needed to use the SharePoint object model
+    $(document).ready(function () {
+        getAllUsers();
+        $('#addBtn').click(saveUser);
+    });
+
+
+```
+
+Hit F5 and debug! Post your issues [here](https://github.com/CiprianoFreitas/SharePointAddInsWorkShop/issues)
 **That's it!** You've just created a simple SharePoint app
